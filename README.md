@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:1f4e8c&height=190&section=header&text=Miguel%20%C3%81ngel%20Camp%C3%B3n&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Ingeniero%20Inform%C3%A1tico%20%C2%B7%20Ingenier%C3%ADa%20del%20Software&descAlignY=58&descSize=18" alt="banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:1f4e8c&height=190&section=header&text=Miguel%20%C3%81ngel%20Camp%C3%B3n&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Graduado%20en%20Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20Ingenier%C3%ADa%20del%20Software&descAlignY=58&descSize=18" alt="banner"/>
 </p>
 
 <p align="center">
@@ -17,10 +17,10 @@
 
 ## 👋 Sobre mí
 
-Ingeniero Informático por la **Universidad de Extremadura** (especialidad Ingeniería del Software). Me gusta construir cosas que funcionen de principio a fin: desde la base de datos y la API hasta el despliegue con Docker.
+Graduado en **Ingeniería Informática** por la **Universidad de Extremadura** (Ingeniería del Software). Me gusta construir cosas que funcionen de principio a fin: desde la base de datos y la API hasta el despliegue con Docker.
 
 - 🔧 Trabajo sobre todo con **Python, Java y C#**, bases de datos relacionales y entornos **Linux**
-- 🧠 En mi TFG he desarrollado una librería y una aplicación web para **procesar y clasificar señales EEG con IA**
+- 🧠 En mi TFG, defendido en noviembre de 2026, desarrollé una librería y una aplicación web para **procesar y clasificar señales EEG con IA**
 - 🌱 Ahora mismo aprendiendo: self-hosting, automatización y electrónica con **ESP32**
 - 🎾 Fuera del código: pádel y deporte
 
@@ -32,12 +32,12 @@ Ingeniero Informático por la **Universidad de Extremadura** (especialidad Ingen
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 TFG · Análisis de señales EEG con IA</h3>
-      <p>Librería modular en Python y aplicación web en Django + SQLite para procesar y clasificar <b>4.574 grabaciones EEG</b>, en colaboración con investigadores de Ciencias del Deporte.</p>
+      <p>Librería modular en Python (EEG-Library) y aplicación web en Django + SQLite (EEG-Platform) para procesar y clasificar <b>4.574 grabaciones EEG</b> de 177 participantes (172,8 h de señal), en colaboración con investigadores de Ciencias del Deporte.</p>
       <ul>
         <li>Pipeline completo: filtrado, ICA, análisis espectral, extracción de características</li>
         <li>Random Forest, regresión logística y EEGNet (PyTorch → ONNX)</li>
-        <li>Procesado por lotes en paralelo · Windows, Linux y macOS</li>
-        <li><b>589 tests</b> automatizados</li>
+        <li>Procesado por lotes en paralelo: todo el estudio en menos de una hora, con un 99,3 % de grabaciones correctas · Windows, Linux y macOS</li>
+        <li><b>596 tests</b> automatizados</li>
       </ul>
       <img src="https://skillicons.dev/icons?i=py,django,sqlite,pytorch,sklearn,js" />
     </td>
