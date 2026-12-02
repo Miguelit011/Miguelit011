@@ -21,7 +21,7 @@ Graduado en **Ingeniería Informática** por la **Universidad de Extremadura** (
 
 - 🔧 Trabajo sobre todo con **Python, Java y C#**, bases de datos relacionales y entornos **Linux**
 - 🧠 En mi TFG, defendido en noviembre de 2026, desarrollé una librería y una aplicación web para **procesar y clasificar señales EEG con IA**
-- 🌱 Ahora mismo aprendiendo: self-hosting, automatización y electrónica con **ESP32**
+- 🌱 Ahora mismo aprendiendo: self-hosting y automatización
 - 🎾 Fuera del código: pádel y deporte
 
 ---
