@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b2545,100:1f4e8c&height=190&section=header&text=Miguel%20%C3%81ngel%20Camp%C3%B3n&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Graduado%20en%20Ingenier%C3%ADa%20Inform%C3%A1tica%20%C2%B7%20Ingenier%C3%ADa%20del%20Software&descAlignY=58&descSize=18" alt="banner"/>
+  <img src="assets/banner-matrix.svg" width="100%" alt="Miguel Ángel Campón · Graduado en Ingeniería Informática · Ingeniería del Software"/>
 </p>
 
 <p align="center">
